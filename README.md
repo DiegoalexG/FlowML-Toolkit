@@ -154,6 +154,19 @@ The models were trained using simulations generated with the open-source flow so
 
 covering both spreading and bouncing regimes.
 
+### Simulation files and execution
+
+To facilitate reproducibility, the C source files (.c) corresponding to all 180 simulations cases are available at [Google Drive](https://drive.google.com/drive/folders/1pVNzOfYmgB6uUUvGoqsiZduNjx8b-ecp?usp=sharing). The auxiliary file utility_functions.h required by the simulation scripts must be kept in the same directory as the corresponding .c files.
+
+Before running the simulations, users must install Basilisk by following the instructions available at the official [Basilisk tutorial](https://basilisk.fr/Tutorial).
+
+Once Basilisk is installed, navigate to the directory containing the simulation files and compile and execute the desired case using the following commands:
+
+1) qcc -O2 -Wall tst_7_1.c -o tst_7_1 -lm
+2) ./tst_7_1
+
+Replace tst_7_1 with the desired simulation file name. The first command compiles the source code using the Basilisk compiler (qcc), while the second executes the generated binary. These commands can be used directly on Linux-based systems.
+
 ## Citation
 
 If you use this repository in your research, please cite:
